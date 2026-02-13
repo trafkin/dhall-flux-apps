@@ -1,0 +1,22 @@
+# Generated files
+generated/
+*.yaml.bak
+
+# Dhall cache
+.dhall-cache/
+*.dhall-hash
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
